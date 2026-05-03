@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👋 Hi, I'm Muhammad
 
-<!--
-**aptechmuhammadiftikhar-byte/aptechmuhammadiftikhar-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+## 🚀 About Me
+I'm a passionate front-end developer who enjoys building clean and responsive web interfaces. I love turning ideas into reality using code and continuously improving my skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Skills
+- 🌐 HTML5
+- 🎨 CSS3
+- ⚡ JavaScript
+- 🧩 jQuery
+- 📱 Bootstrap
+
+## 🛠️ What I Do
+- Build responsive and user-friendly websites
+- Create interactive UI components
+- Optimize web performance and design
+
+## 📚 Currently Learning
+- Advanced JavaScript
+- Modern frameworks (like React)
+- UI/UX best practices
+
+## 📈 Goals
+- Contribute to open-source projects
+- Build real-world applications
+- Grow as a full-stack developer
+
+## 📫 Contact Me
+- GitHub: https://github.com/your-username
+
+---
+
+⭐️ Feel free to check out my repositories and give a star if you like my work!
